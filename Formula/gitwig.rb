@@ -1,20 +1,20 @@
 class Gitwig < Formula
   desc "Rust-based Terminal User Interface (TUI) for Git"
   homepage "https://github.com/tareqmy/gitwig"
-  version "2.6.7"
+  version "2.8.0"
 
   if OS.mac?
     if Hardware::CPU.intel?
       url "https://github.com/tareqmy/gitwig/releases/download/v#{version}/gitwig-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "2cae2225ee33eca5a462636d40e572255587195fed5d6c60d4930719cf7ce693"
+      sha256 "38e2c24a7ad4c988a804c64447190d7af408762a0f899b3c1df9401c75632ae9"
     elsif Hardware::CPU.arm?
       url "https://github.com/tareqmy/gitwig/releases/download/v#{version}/gitwig-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "8ffb71281a5bfb1b03874a834d16a7730f23435eab3b6eef63c8990fa8e88d79"
+      sha256 "c186ce9018514bfdbd24603dd8d0e6c1c070091206c49bfc2b7af0ba26b145f2"
     end
   elsif OS.linux?
     if Hardware::CPU.intel?
       url "https://github.com/tareqmy/gitwig/releases/download/v#{version}/gitwig-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e52485e35d1dfc4e0b59b71a72e758f21e0904218a38bf3bc2e9a428290309f8"
+      sha256 "0541c1c4ae48de496d7bcb5f2f9dce8f7eeefff1b409686ed976feac4287fb9c"
     end
   end
 
